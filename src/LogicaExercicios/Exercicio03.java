@@ -2,6 +2,7 @@ package LogicaExercicios;
 
 import java.util.Scanner;
 
+//Menu de produtos
 public class Exercicio03 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

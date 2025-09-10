@@ -1,5 +1,6 @@
 package LogicaExercicios;
 
+//Soma dos indices da Matriz
 public class Exercicio07 {
     public static void main(String[] args) {
         for (int i = 0; i < 5; i++) {

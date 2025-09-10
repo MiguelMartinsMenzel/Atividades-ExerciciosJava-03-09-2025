@@ -1,5 +1,6 @@
 package LogicaExercicios;
 
+//Tabuada do 1 a 10
 public class Exercicio05 {
     public static void main(String[] args) {
         int i = 1;

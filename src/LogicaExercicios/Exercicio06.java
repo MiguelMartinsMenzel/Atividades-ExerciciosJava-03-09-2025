@@ -2,6 +2,7 @@ package LogicaExercicios;
 
 import java.util.Scanner;
 
+//Digitar para sair
 public class Exercicio06 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
